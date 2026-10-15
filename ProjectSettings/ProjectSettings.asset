@@ -932,10 +932,10 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: 5479bb98-b258-40e8-a513-3792223d102f
+  cloudProjectId: f7204d03-008a-4966-a410-bfc0afda72d6
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: PawCareSimulation 2026-10-03_20-42-32
+  projectName: PawCareSimulation
   organizationId: pawcaresimulation
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
