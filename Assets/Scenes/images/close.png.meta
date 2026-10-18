@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: 649d850138d74794abef6f222db8fb87
+=======
+guid: 6b520e11449199542a2dde53037f9310
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -46,7 +50,11 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
+<<<<<<< HEAD
   spriteMode: 2
+=======
+  spriteMode: 1
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -109,6 +117,7 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+<<<<<<< HEAD
   - serializedVersion: 4
     buildTarget: WebGL
     maxTextureSize: 2048
@@ -122,6 +131,8 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+=======
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -129,12 +140,21 @@ TextureImporter:
       name: close_0
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 492
         y: 0
         width: 2703
         height: 2813
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
+=======
+        x: 0
+        y: 0
+        width: 3750
+        height: 2813
+      alignment: 0
+      pivot: {x: 0, y: 0}
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,7 +172,11 @@ TextureImporter:
     physicsShape: []
     bones: []
     spriteID: 5e97eb03825dee720800000000000000
+<<<<<<< HEAD
     internalID: 1537655665
+=======
+    internalID: 0
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
     vertices: []
     indices: 
     edges: []
@@ -160,8 +184,12 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
+<<<<<<< HEAD
     nameFileIdTable:
       close_0: -8542653549661865833
+=======
+    nameFileIdTable: {}
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

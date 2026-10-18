@@ -932,11 +932,19 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
+<<<<<<< HEAD
   cloudProjectId: f7204d03-008a-4966-a410-bfc0afda72d6
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
   projectName: PawCareSimulation
   organizationId: pawcaresimulation
+=======
+  cloudProjectId: 
+  framebufferDepthMemorylessMode: 0
+  qualitySettingsNames: []
+  projectName: 
+  organizationId: 
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}

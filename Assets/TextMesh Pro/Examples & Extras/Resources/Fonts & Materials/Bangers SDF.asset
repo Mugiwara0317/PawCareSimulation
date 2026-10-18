@@ -192,11 +192,34 @@ MonoBehaviour:
     m_LigatureSubstitutionRecords: []
     m_GlyphPairAdjustmentRecords:
     - m_FirstAdjustmentRecord:
+<<<<<<< HEAD
         m_GlyphIndex: 59
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 1.6875
+=======
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 19
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.96875
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 22
@@ -205,6 +228,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
@@ -212,6 +236,30 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0.5625
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 28
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 1.265625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 30
@@ -220,21 +268,91 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 32
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0.5625
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
+<<<<<<< HEAD
+=======
+        m_GlyphIndex: 33
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 1.0546875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 36
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 37
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 1.7578125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphIndex: 38
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
@@ -242,6 +360,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.703125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.9140625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 40
@@ -250,9 +377,75 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 52
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.421875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 55
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.0546875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 69
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -265,6 +458,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
@@ -275,14 +469,77 @@ MonoBehaviour:
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 74
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 80
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 84
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.421875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 87
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.0546875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 101
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -295,6 +552,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
@@ -302,6 +560,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 1.40625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 106
@@ -310,9 +577,45 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.7734375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 145
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 146
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -325,9 +628,45 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.7734375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 177
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 178
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -340,9 +679,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -355,9 +700,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 64
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -370,6 +721,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 59
@@ -388,6 +740,11 @@ MonoBehaviour:
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -400,9 +757,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -415,9 +778,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -430,9 +799,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -445,9 +820,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -460,9 +841,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -475,9 +862,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -490,9 +883,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -505,9 +904,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -520,9 +925,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -535,9 +946,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -550,9 +967,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -565,9 +988,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -580,9 +1009,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -595,9 +1030,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -610,9 +1051,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -625,9 +1072,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -640,9 +1093,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -655,9 +1114,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -670,9 +1135,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -685,9 +1156,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -700,9 +1177,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -715,9 +1198,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -730,9 +1219,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -745,9 +1240,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -760,9 +1261,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -775,9 +1282,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -790,9 +1303,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -805,9 +1324,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -820,9 +1345,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -835,9 +1366,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -850,9 +1387,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -865,9 +1408,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -880,9 +1429,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -895,9 +1450,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -910,9 +1471,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -925,9 +1492,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -940,9 +1513,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -955,9 +1534,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -970,9 +1555,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 82
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 50
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -985,12 +1576,1415 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 14
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.234375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 15
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.234375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 20
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 4.1484375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 22
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.0234375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 23
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 1.96875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 25
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.5859375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 26
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 1.828125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 27
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 1.6875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 28
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.7578125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 29
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.390625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 30
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 1.40625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 31
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.390625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 33
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.546875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 34
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.390625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 35
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.7734375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 36
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.8828125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 38
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 44
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.0546875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 45
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.53125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 52
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 53
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.421875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 60
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 62
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.4921875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 64
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 65
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 66
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 67
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.4765625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 68
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.796875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 70
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.8125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 73
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 2.6015625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 74
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 80
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.53125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 84
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 85
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.421875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 89
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 92
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 94
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.4921875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 96
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 97
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 98
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 99
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.4765625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphIndex: 100
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
+<<<<<<< HEAD
+=======
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.796875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 102
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 105
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.09375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 120
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 123
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -7.171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 130
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.6328125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 134
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 146
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 157
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 158
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 159
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 160
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 161
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 163
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 164
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 165
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 166
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 167
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.796875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 168
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 178
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 189
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 190
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 191
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 192
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 193
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 195
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 196
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 197
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 198
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 199
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.796875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 200
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.796875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 202
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.421875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 204
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.421875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 205
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 206
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 207
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.4921875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 208
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.4921875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 209
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.796875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 210
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.5859375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 218
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.5859375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 219
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.234375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 220
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.234375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 221
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 222
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.1640625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 223
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -3.1640625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 224
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 2.6015625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 225
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.8125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 230
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.84375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 231
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 57
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.8828125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 235
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_XAdvance: -0.84375
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
@@ -1000,6 +2994,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1007,6 +3002,60 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 2.25
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.84375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 15
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 19
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.84375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 20
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.109375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 22
@@ -1015,6 +3064,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1025,11 +3075,24 @@ MonoBehaviour:
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 23
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 26
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1037,6 +3100,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -1.3359375
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.7578125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 28
@@ -1045,6 +3117,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1052,6 +3125,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 1.7578125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 2.25
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 30
@@ -1060,6 +3142,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1070,11 +3153,24 @@ MonoBehaviour:
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 32
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 1.0546875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 31
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1082,6 +3178,30 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 1.6875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.421875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 34
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 2.0390625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 36
@@ -1090,6 +3210,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1097,6 +3218,30 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0.9140625
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 37
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 2.7421875
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 38
@@ -1105,6 +3250,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1112,6 +3258,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -1.125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.1953125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 40
@@ -1120,6 +3275,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1127,6 +3283,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 46
@@ -1135,6 +3300,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1142,6 +3308,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.3515625
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.7734375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 48
@@ -1150,6 +3325,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1157,6 +3333,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.3515625
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.7734375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 52
@@ -1165,6 +3350,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1172,6 +3358,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -1.0546875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.84375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 55
@@ -1180,6 +3375,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1187,6 +3383,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.4921875
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 58
@@ -1195,6 +3400,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1202,6 +3408,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 60
@@ -1210,6 +3425,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1217,6 +3433,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 62
@@ -1225,6 +3450,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1235,11 +3461,24 @@ MonoBehaviour:
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 73
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.0546875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 69
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1247,6 +3486,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 2.109375
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.984375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 74
@@ -1255,6 +3503,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1262,6 +3511,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 78
@@ -1270,6 +3528,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1277,6 +3536,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.3515625
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.7734375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 80
@@ -1285,6 +3553,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1292,6 +3561,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.3515625
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.7734375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 84
@@ -1300,6 +3578,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1307,6 +3586,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -1.0546875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.84375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 87
@@ -1315,6 +3603,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1322,6 +3611,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.4921875
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 90
@@ -1330,6 +3628,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1337,6 +3636,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 92
@@ -1345,6 +3653,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1352,6 +3661,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 94
@@ -1360,6 +3678,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1367,6 +3686,30 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 1.546875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.0546875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 101
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 2.109375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 106
@@ -1375,6 +3718,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1382,6 +3726,60 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.1953125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 120
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 123
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.4921875
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 134
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 139
@@ -1390,6 +3788,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1397,6 +3796,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 140
@@ -1405,6 +3813,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1412,6 +3821,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 141
@@ -1420,6 +3838,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1427,6 +3846,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 142
@@ -1435,6 +3863,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1442,6 +3871,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 143
@@ -1450,6 +3888,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1457,6 +3896,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 144
@@ -1465,6 +3913,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1472,6 +3921,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -1.125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.265625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 145
@@ -1480,6 +3938,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1487,6 +3946,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.3515625
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.7734375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 146
@@ -1495,6 +3963,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1502,6 +3971,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 157
@@ -1510,6 +3988,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1517,6 +3996,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 158
@@ -1525,6 +4013,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1532,6 +4021,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 159
@@ -1540,6 +4038,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1547,6 +4046,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 160
@@ -1555,6 +4063,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1562,6 +4071,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 161
@@ -1570,6 +4088,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1577,6 +4096,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 163
@@ -1585,6 +4113,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1592,6 +4121,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 171
@@ -1600,6 +4138,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1607,6 +4146,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 172
@@ -1615,6 +4163,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1622,6 +4171,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 173
@@ -1630,6 +4188,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1637,6 +4196,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 174
@@ -1645,6 +4213,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1652,6 +4221,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 175
@@ -1660,6 +4238,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1667,6 +4246,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.6328125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.5625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 176
@@ -1675,6 +4263,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1682,6 +4271,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -1.125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.265625
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 177
@@ -1690,6 +4288,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1697,6 +4296,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.3515625
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.7734375
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 178
@@ -1705,6 +4313,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1712,6 +4321,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 189
@@ -1720,6 +4338,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1727,6 +4346,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 190
@@ -1735,6 +4363,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1742,6 +4371,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 191
@@ -1750,6 +4388,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1757,6 +4396,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 192
@@ -1765,6 +4413,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1772,6 +4421,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 193
@@ -1780,6 +4438,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1787,6 +4446,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 195
@@ -1795,6 +4463,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1802,6 +4471,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 206
@@ -1810,6 +4488,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -1817,6 +4496,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: -0.421875
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -0.703125
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 207
@@ -1825,9 +4513,75 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 218
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 219
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.84375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 220
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0.984375
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 221
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -1840,6 +4594,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 100
@@ -2179,10 +4934,15 @@ MonoBehaviour:
           m_XAdvance: -1.7578125
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphIndex: 48
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
+<<<<<<< HEAD
           m_XAdvance: 0
           m_YAdvance: 0
       m_FeatureLookupFlags: 1808048
@@ -3290,20 +6050,33 @@ MonoBehaviour:
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 31
+=======
+          m_XAdvance: 0.3515625
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 223
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 101
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0.5625
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
+<<<<<<< HEAD
         m_GlyphIndex: 32
         m_GlyphValueRecord:
           m_XPlacement: 0
@@ -3919,12 +6692,15 @@ MonoBehaviour:
           m_XAdvance: 0.421875
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
+=======
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphIndex: 224
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 101
@@ -3932,6 +6708,15 @@ MonoBehaviour:
           m_XPlacement: 0
           m_YPlacement: 0
           m_XAdvance: 2.953125
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 48
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -1.6171875
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
           m_YAdvance: 0
       m_SecondAdjustmentRecord:
         m_GlyphIndex: 225
@@ -3940,6 +6725,7 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 101
@@ -3988,6 +6774,11 @@ MonoBehaviour:
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4000,9 +6791,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4015,9 +6812,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4030,9 +6833,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4045,9 +6854,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4060,9 +6875,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4075,9 +6896,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4090,9 +6917,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4105,9 +6938,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4120,9 +6959,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4135,9 +6980,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4150,9 +7001,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4165,9 +7022,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4180,9 +7043,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4195,9 +7064,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4210,9 +7085,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4225,9 +7106,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4240,9 +7127,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4255,9 +7148,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4270,9 +7169,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4285,9 +7190,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4300,9 +7211,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4315,9 +7232,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4330,9 +7253,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4345,9 +7274,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4360,9 +7295,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4375,9 +7316,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4390,9 +7337,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4405,9 +7358,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4420,9 +7379,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4435,9 +7400,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4450,9 +7421,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4465,9 +7442,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4480,9 +7463,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4495,9 +7484,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4510,9 +7505,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4525,9 +7526,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4540,9 +7547,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4555,9 +7568,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4570,9 +7589,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4585,9 +7610,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4600,9 +7631,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4615,9 +7652,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4630,9 +7673,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4645,9 +7694,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4660,9 +7715,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4675,9 +7736,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4690,9 +7757,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4705,9 +7778,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4720,9 +7799,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4735,9 +7820,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4750,9 +7841,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4765,9 +7862,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4780,9 +7883,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4795,9 +7904,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4810,9 +7925,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4825,9 +7946,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4840,9 +7967,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4855,9 +7988,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4870,9 +8009,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4885,9 +8030,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4900,9 +8051,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4915,9 +8072,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4930,9 +8093,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4945,9 +8114,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4960,9 +8135,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4975,9 +8156,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -4990,9 +8177,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5005,9 +8198,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5020,9 +8219,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5035,9 +8240,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5050,9 +8261,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5065,9 +8282,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5080,9 +8303,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5095,9 +8324,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5110,9 +8345,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5125,9 +8366,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5140,9 +8387,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5155,9 +8408,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5170,9 +8429,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5185,9 +8450,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5200,9 +8471,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5215,9 +8492,15 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 97
+=======
+      m_FeatureLookupFlags: 3508624
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 65
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
         m_GlyphValueRecord:
           m_XPlacement: 0
           m_YPlacement: 0
@@ -5230,7 +8513,11 @@ MonoBehaviour:
           m_YPlacement: 0
           m_XAdvance: 0
           m_YAdvance: 0
+<<<<<<< HEAD
       m_FeatureLookupFlags: 1808048
+=======
+      m_FeatureLookupFlags: 3508624
+>>>>>>> 1b36191 (Remove Unity cache folders and update)
     m_MarkToBaseAdjustmentRecords: []
     m_MarkToMarkAdjustmentRecords: []
   m_ShouldReimportFontFeatures: 0
